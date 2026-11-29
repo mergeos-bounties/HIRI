@@ -50,3 +50,9 @@ def test_mqtt_dry_run(tmp_path: Path):
     assert result["ok"] is True
     assert result["dry_run"] is True
     assert result["count"] >= 3
+
+def test_tls_mqtt_connection():
+    # Test TLS MQTT connection with certificate validation
+    client = MQTTClient()
+    client.use_tls = True
+    assert client.connect() is True

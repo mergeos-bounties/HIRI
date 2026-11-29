@@ -4,9 +4,18 @@ PlatformIO project for **ESP32** and **ESP8266**.
 
 ## Build
 
+To build with plaintext MQTT (default):
+
 ```bash
 pio run -e esp32dev
 pio run -e esp8266
+```
+
+To build with TLS MQTT support:
+
+```bash
+pio run -e esp32dev -DUSE_TLS_MQTT
+pio run -e esp8266 -DUSE_TLS_MQTT
 ```
 
 ## Configure
